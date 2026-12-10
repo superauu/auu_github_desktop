@@ -35,7 +35,7 @@ jobs:
           cache: 'npm'
 
       - name: Setup Rust Toolchain
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable（SHA 钉版后 toolchain 需显式传入）
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable（SHA 钉版后 toolchain 需显式传入）
         with:
           toolchain: stable
           targets: ${{ matrix.target }}
@@ -130,7 +130,7 @@ jobs:
           cache: 'npm'
 
       - name: Setup Rust Toolchain
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable（SHA 钉版后 toolchain 需显式传入）
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable（SHA 钉版后 toolchain 需显式传入）
         with:
           toolchain: stable
 
